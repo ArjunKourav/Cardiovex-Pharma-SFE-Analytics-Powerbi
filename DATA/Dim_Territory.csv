@@ -1,0 +1,13 @@
+Territory_ID,City,State,Zone,Account_Load_Index
+TER_01,Mumbai Metro,Maharashtra,West,1.35
+TER_02,Pune Urban,Maharashtra,West,1.18
+TER_03,Ahmedabad,Gujarat,West,1.05
+TER_04,Delhi NCR,Delhi,North,1.32
+TER_05,Jaipur,Rajasthan,North,0.95
+TER_06,Lucknow,Uttar Pradesh,North,1.1
+TER_07,Bengaluru,Karnataka,South,1.12
+TER_08,Chennai,Tamil Nadu,South,0.98
+TER_09,Hyderabad,Telangana,South,1.06
+TER_10,Kolkata,West Bengal,East,1.14
+TER_11,Bhubaneswar,Odisha,East,0.86
+TER_12,Patna,Bihar,East,0.92

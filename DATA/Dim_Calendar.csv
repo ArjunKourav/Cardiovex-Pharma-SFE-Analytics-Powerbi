@@ -1,0 +1,13 @@
+Date_Key,Month_Num,Month_Name,Quarter,Year,Launch_Phase
+2026-01-01,1,Jan,Q1,2026,Phase 1: Awareness
+2026-02-01,2,Feb,Q1,2026,Phase 1: Awareness
+2026-03-01,3,Mar,Q1,2026,Phase 1: Awareness
+2026-04-01,4,Apr,Q2,2026,Phase 1: Awareness
+2026-05-01,5,May,Q2,2026,Phase 2: Adoption
+2026-06-01,6,Jun,Q2,2026,Phase 2: Adoption
+2026-07-01,7,Jul,Q3,2026,Phase 2: Adoption
+2026-08-01,8,Aug,Q3,2026,Phase 2: Adoption
+2026-09-01,9,Sep,Q3,2026,Phase 3: Retention
+2026-10-01,10,Oct,Q4,2026,Phase 3: Retention
+2026-11-01,11,Nov,Q4,2026,Phase 3: Retention
+2026-12-01,12,Dec,Q4,2026,Phase 3: Retention

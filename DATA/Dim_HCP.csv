@@ -1,0 +1,601 @@
+HCP_ID,Doctor_Name,Specialty,Hospital_Tier,Territory_ID,Baseline_Patient_Volume,Potential_Decile
+HCP_0001,Dr. Vikram Bhat,Internal Medicine,Private Clinic,TER_01,177,7
+HCP_0002,Dr. Amit Trivedi,General Physician,Nursing Home,TER_02,96,4
+HCP_0003,Dr. Kavita Joshi,Internal Medicine,Nursing Home,TER_03,103,4
+HCP_0004,Dr. Ananya Banerjee,Cardiologist,Tier 1 Corporate Hospital,TER_04,230,9
+HCP_0005,Dr. Ananya Reddy,Internal Medicine,Nursing Home,TER_05,102,4
+HCP_0006,Dr. Swati Trivedi,Cardiologist,Private Clinic,TER_06,219,8
+HCP_0007,Dr. Rekha Joshi,General Physician,Nursing Home,TER_07,46,1
+HCP_0008,Dr. Vikram Bhat,General Physician,Tier 1 Corporate Hospital,TER_08,91,3
+HCP_0009,Dr. Meera Bhat,Internal Medicine,Nursing Home,TER_09,133,6
+HCP_0010,Dr. Ananya Trivedi,Internal Medicine,Tier 1 Corporate Hospital,TER_10,126,5
+HCP_0011,Dr. Deepa Sharma,Internal Medicine,Nursing Home,TER_11,187,8
+HCP_0012,Dr. Nikhil Menon,Cardiologist,Private Clinic,TER_12,198,8
+HCP_0013,Dr. Sunita Reddy,Internal Medicine,Nursing Home,TER_01,200,8
+HCP_0014,Dr. Nikhil Nair,Internal Medicine,Nursing Home,TER_02,142,6
+HCP_0015,Dr. Deepa Menon,Internal Medicine,Tier 1 Corporate Hospital,TER_03,112,5
+HCP_0016,Dr. Manoj Agarwal,Internal Medicine,Nursing Home,TER_04,171,7
+HCP_0017,Dr. Kavita Choudhury,General Physician,Private Clinic,TER_05,78,3
+HCP_0018,Dr. Kavita Bhat,General Physician,Private Clinic,TER_06,90,3
+HCP_0019,Dr. Deepa Deshmukh,General Physician,Private Clinic,TER_07,101,4
+HCP_0020,Dr. Nikhil Malhotra,General Physician,Private Clinic,TER_08,69,2
+HCP_0021,Dr. Manoj Sharma,Cardiologist,Nursing Home,TER_09,234,9
+HCP_0022,Dr. Suresh Menon,Cardiologist,Tier 1 Corporate Hospital,TER_10,284,10
+HCP_0023,Dr. Amit Deshmukh,General Physician,Nursing Home,TER_11,38,1
+HCP_0024,Dr. Kavita Choudhury,Internal Medicine,Tier 1 Corporate Hospital,TER_12,178,7
+HCP_0025,Dr. Sunita Patel,Internal Medicine,Private Clinic,TER_01,167,7
+HCP_0026,Dr. Rajesh Patel,Internal Medicine,Nursing Home,TER_02,142,6
+HCP_0027,Dr. Deepa Trivedi,Internal Medicine,Private Clinic,TER_03,202,8
+HCP_0028,Dr. Ananya Patel,General Physician,Private Clinic,TER_04,67,2
+HCP_0029,Dr. Meera Saxena,Internal Medicine,Private Clinic,TER_05,125,5
+HCP_0030,Dr. Rajesh Iyer,Internal Medicine,Private Clinic,TER_06,104,4
+HCP_0031,Dr. Amit Kulkarni,Internal Medicine,Tier 1 Corporate Hospital,TER_07,135,6
+HCP_0032,Dr. Ananya Patel,Cardiologist,Nursing Home,TER_08,161,7
+HCP_0033,Dr. Deepa Sharma,General Physician,Private Clinic,TER_09,56,2
+HCP_0034,Dr. Pranav Deshmukh,Internal Medicine,Nursing Home,TER_10,190,8
+HCP_0035,Dr. Swati Choudhury,Internal Medicine,Tier 1 Corporate Hospital,TER_11,99,4
+HCP_0036,Dr. Pranav Banerjee,Internal Medicine,Tier 1 Corporate Hospital,TER_12,106,5
+HCP_0037,Dr. Deepa Deshmukh,Cardiologist,Tier 1 Corporate Hospital,TER_01,161,7
+HCP_0038,Dr. Sanjay Malhotra,Cardiologist,Nursing Home,TER_02,183,7
+HCP_0039,Dr. Deepa Joshi,General Physician,Private Clinic,TER_03,44,1
+HCP_0040,Dr. Sanjay Deshmukh,Cardiologist,Tier 1 Corporate Hospital,TER_04,180,7
+HCP_0041,Dr. Ananya Iyer,Cardiologist,Tier 1 Corporate Hospital,TER_05,286,10
+HCP_0042,Dr. Amit Sharma,Internal Medicine,Tier 1 Corporate Hospital,TER_06,160,7
+HCP_0043,Dr. Vikram Menon,Cardiologist,Nursing Home,TER_07,198,8
+HCP_0044,Dr. Suresh Trivedi,Internal Medicine,Private Clinic,TER_08,182,7
+HCP_0045,Dr. Rekha Iyer,Cardiologist,Tier 1 Corporate Hospital,TER_09,260,9
+HCP_0046,Dr. Sanjay Gupta,General Physician,Nursing Home,TER_10,35,1
+HCP_0047,Dr. Pranav Menon,Internal Medicine,Nursing Home,TER_11,194,8
+HCP_0048,Dr. Manoj Reddy,Cardiologist,Tier 1 Corporate Hospital,TER_12,271,9
+HCP_0049,Dr. Pranav Banerjee,Internal Medicine,Tier 1 Corporate Hospital,TER_01,75,3
+HCP_0050,Dr. Deepa Joshi,Cardiologist,Tier 1 Corporate Hospital,TER_02,233,9
+HCP_0051,Dr. Meera Choudhury,Cardiologist,Private Clinic,TER_03,213,8
+HCP_0052,Dr. Manoj Patel,Cardiologist,Tier 1 Corporate Hospital,TER_04,230,9
+HCP_0053,Dr. Rekha Menon,Cardiologist,Tier 1 Corporate Hospital,TER_05,238,9
+HCP_0054,Dr. Nikhil Kulkarni,Internal Medicine,Tier 1 Corporate Hospital,TER_06,159,6
+HCP_0055,Dr. Swati Malhotra,Cardiologist,Tier 1 Corporate Hospital,TER_07,167,7
+HCP_0056,Dr. Pranav Malhotra,General Physician,Private Clinic,TER_08,71,2
+HCP_0057,Dr. Deepa Menon,Internal Medicine,Nursing Home,TER_09,75,3
+HCP_0058,Dr. Nikhil Banerjee,General Physician,Private Clinic,TER_10,99,4
+HCP_0059,Dr. Deepa Reddy,Cardiologist,Nursing Home,TER_11,228,9
+HCP_0060,Dr. Ananya Choudhury,Internal Medicine,Nursing Home,TER_12,175,7
+HCP_0061,Dr. Ananya Joshi,General Physician,Private Clinic,TER_01,62,2
+HCP_0062,Dr. Nikhil Sharma,Cardiologist,Tier 1 Corporate Hospital,TER_02,179,7
+HCP_0063,Dr. Swati Banerjee,General Physician,Private Clinic,TER_03,93,4
+HCP_0064,Dr. Suresh Gupta,Cardiologist,Tier 1 Corporate Hospital,TER_04,202,8
+HCP_0065,Dr. Sanjay Kulkarni,Internal Medicine,Private Clinic,TER_05,95,4
+HCP_0066,Dr. Amit Verma,Cardiologist,Nursing Home,TER_06,321,10
+HCP_0067,Dr. Deepa Menon,Cardiologist,Tier 1 Corporate Hospital,TER_07,240,9
+HCP_0068,Dr. Manoj Choudhury,Cardiologist,Nursing Home,TER_08,167,7
+HCP_0069,Dr. Kavita Verma,Cardiologist,Private Clinic,TER_09,206,8
+HCP_0070,Dr. Rajesh Kulkarni,Internal Medicine,Nursing Home,TER_10,93,4
+HCP_0071,Dr. Manoj Trivedi,Cardiologist,Private Clinic,TER_11,220,8
+HCP_0072,Dr. Amit Iyer,General Physician,Private Clinic,TER_12,71,2
+HCP_0073,Dr. Manoj Kulkarni,Cardiologist,Tier 1 Corporate Hospital,TER_01,284,10
+HCP_0074,Dr. Sanjay Malhotra,General Physician,Private Clinic,TER_02,58,2
+HCP_0075,Dr. Amit Nair,General Physician,Private Clinic,TER_03,24,1
+HCP_0076,Dr. Swati Reddy,General Physician,Private Clinic,TER_04,28,1
+HCP_0077,Dr. Sanjay Saxena,General Physician,Private Clinic,TER_05,65,2
+HCP_0078,Dr. Sunita Menon,Cardiologist,Nursing Home,TER_06,266,9
+HCP_0079,Dr. Rajesh Sharma,Internal Medicine,Tier 1 Corporate Hospital,TER_07,183,7
+HCP_0080,Dr. Kavita Agarwal,General Physician,Private Clinic,TER_08,23,1
+HCP_0081,Dr. Nikhil Malhotra,General Physician,Private Clinic,TER_09,73,2
+HCP_0082,Dr. Sanjay Joshi,General Physician,Nursing Home,TER_10,86,3
+HCP_0083,Dr. Pranav Bhat,Internal Medicine,Nursing Home,TER_11,135,6
+HCP_0084,Dr. Manoj Sharma,General Physician,Private Clinic,TER_12,81,3
+HCP_0085,Dr. Meera Reddy,Cardiologist,Tier 1 Corporate Hospital,TER_01,261,9
+HCP_0086,Dr. Suresh Verma,General Physician,Private Clinic,TER_02,66,2
+HCP_0087,Dr. Manoj Gupta,Internal Medicine,Private Clinic,TER_03,94,4
+HCP_0088,Dr. Pranav Deshmukh,Cardiologist,Tier 1 Corporate Hospital,TER_04,287,10
+HCP_0089,Dr. Swati Verma,Internal Medicine,Nursing Home,TER_05,86,3
+HCP_0090,Dr. Suresh Saxena,General Physician,Private Clinic,TER_06,47,1
+HCP_0091,Dr. Swati Gupta,Cardiologist,Nursing Home,TER_07,280,10
+HCP_0092,Dr. Meera Sharma,Cardiologist,Tier 1 Corporate Hospital,TER_08,299,10
+HCP_0093,Dr. Sanjay Patel,Cardiologist,Tier 1 Corporate Hospital,TER_09,301,10
+HCP_0094,Dr. Suresh Iyer,Cardiologist,Private Clinic,TER_10,259,9
+HCP_0095,Dr. Sunita Joshi,General Physician,Nursing Home,TER_11,49,2
+HCP_0096,Dr. Rajesh Gupta,Cardiologist,Tier 1 Corporate Hospital,TER_12,262,9
+HCP_0097,Dr. Swati Sharma,General Physician,Nursing Home,TER_01,104,4
+HCP_0098,Dr. Suresh Verma,General Physician,Private Clinic,TER_02,20,1
+HCP_0099,Dr. Suresh Agarwal,Cardiologist,Nursing Home,TER_03,239,9
+HCP_0100,Dr. Suresh Malhotra,General Physician,Private Clinic,TER_04,72,2
+HCP_0101,Dr. Manoj Patel,General Physician,Nursing Home,TER_05,97,4
+HCP_0102,Dr. Rekha Deshmukh,Cardiologist,Tier 1 Corporate Hospital,TER_06,148,6
+HCP_0103,Dr. Nikhil Banerjee,General Physician,Private Clinic,TER_07,91,3
+HCP_0104,Dr. Ananya Deshmukh,Internal Medicine,Private Clinic,TER_08,124,5
+HCP_0105,Dr. Rajesh Verma,Internal Medicine,Nursing Home,TER_09,131,5
+HCP_0106,Dr. Rekha Banerjee,Internal Medicine,Nursing Home,TER_10,159,6
+HCP_0107,Dr. Ananya Banerjee,General Physician,Private Clinic,TER_11,83,3
+HCP_0108,Dr. Pranav Banerjee,Internal Medicine,Nursing Home,TER_12,104,4
+HCP_0109,Dr. Ananya Malhotra,Internal Medicine,Nursing Home,TER_01,153,6
+HCP_0110,Dr. Swati Sharma,General Physician,Private Clinic,TER_02,23,1
+HCP_0111,Dr. Sunita Agarwal,Internal Medicine,Nursing Home,TER_03,143,6
+HCP_0112,Dr. Vikram Iyer,Internal Medicine,Nursing Home,TER_04,117,5
+HCP_0113,Dr. Vikram Verma,Cardiologist,Tier 1 Corporate Hospital,TER_05,239,9
+HCP_0114,Dr. Amit Choudhury,Internal Medicine,Tier 1 Corporate Hospital,TER_06,99,4
+HCP_0115,Dr. Swati Menon,Internal Medicine,Private Clinic,TER_07,135,6
+HCP_0116,Dr. Suresh Agarwal,Internal Medicine,Nursing Home,TER_08,96,4
+HCP_0117,Dr. Rekha Banerjee,Cardiologist,Tier 1 Corporate Hospital,TER_09,234,9
+HCP_0118,Dr. Manoj Iyer,Cardiologist,Tier 1 Corporate Hospital,TER_10,299,10
+HCP_0119,Dr. Vikram Verma,Internal Medicine,Tier 1 Corporate Hospital,TER_11,168,7
+HCP_0120,Dr. Deepa Sharma,Cardiologist,Tier 1 Corporate Hospital,TER_12,145,6
+HCP_0121,Dr. Pranav Patel,Internal Medicine,Private Clinic,TER_01,121,5
+HCP_0122,Dr. Sanjay Patel,Internal Medicine,Nursing Home,TER_02,204,8
+HCP_0123,Dr. Pranav Patel,Cardiologist,Tier 1 Corporate Hospital,TER_03,147,6
+HCP_0124,Dr. Swati Agarwal,General Physician,Tier 1 Corporate Hospital,TER_04,37,1
+HCP_0125,Dr. Suresh Malhotra,Internal Medicine,Tier 1 Corporate Hospital,TER_05,193,8
+HCP_0126,Dr. Swati Reddy,Internal Medicine,Private Clinic,TER_06,160,7
+HCP_0127,Dr. Kavita Malhotra,Cardiologist,Tier 1 Corporate Hospital,TER_07,169,7
+HCP_0128,Dr. Sunita Iyer,General Physician,Private Clinic,TER_08,105,4
+HCP_0129,Dr. Swati Bhat,General Physician,Private Clinic,TER_09,102,4
+HCP_0130,Dr. Sunita Joshi,Internal Medicine,Private Clinic,TER_10,138,6
+HCP_0131,Dr. Meera Agarwal,Internal Medicine,Private Clinic,TER_11,95,4
+HCP_0132,Dr. Rekha Bhat,Cardiologist,Tier 1 Corporate Hospital,TER_12,219,8
+HCP_0133,Dr. Suresh Kulkarni,Cardiologist,Tier 1 Corporate Hospital,TER_01,184,8
+HCP_0134,Dr. Ananya Nair,General Physician,Private Clinic,TER_02,103,4
+HCP_0135,Dr. Rekha Banerjee,General Physician,Private Clinic,TER_03,70,2
+HCP_0136,Dr. Suresh Agarwal,Internal Medicine,Nursing Home,TER_04,118,5
+HCP_0137,Dr. Rajesh Sharma,General Physician,Private Clinic,TER_05,103,4
+HCP_0138,Dr. Meera Menon,Internal Medicine,Private Clinic,TER_06,138,6
+HCP_0139,Dr. Vikram Choudhury,Internal Medicine,Private Clinic,TER_07,151,6
+HCP_0140,Dr. Suresh Malhotra,Cardiologist,Tier 1 Corporate Hospital,TER_08,154,6
+HCP_0141,Dr. Kavita Deshmukh,General Physician,Private Clinic,TER_09,21,1
+HCP_0142,Dr. Vikram Iyer,Cardiologist,Tier 1 Corporate Hospital,TER_10,153,6
+HCP_0143,Dr. Pranav Sharma,Internal Medicine,Nursing Home,TER_11,168,7
+HCP_0144,Dr. Rekha Nair,General Physician,Private Clinic,TER_12,69,2
+HCP_0145,Dr. Rajesh Saxena,General Physician,Nursing Home,TER_01,54,2
+HCP_0146,Dr. Vikram Bhat,General Physician,Tier 1 Corporate Hospital,TER_02,91,3
+HCP_0147,Dr. Suresh Menon,General Physician,Private Clinic,TER_03,54,2
+HCP_0148,Dr. Rekha Kulkarni,General Physician,Private Clinic,TER_04,45,1
+HCP_0149,Dr. Deepa Trivedi,Internal Medicine,Nursing Home,TER_05,114,5
+HCP_0150,Dr. Rajesh Iyer,General Physician,Private Clinic,TER_06,57,2
+HCP_0151,Dr. Deepa Saxena,Internal Medicine,Nursing Home,TER_07,127,5
+HCP_0152,Dr. Nikhil Saxena,Internal Medicine,Tier 1 Corporate Hospital,TER_08,141,6
+HCP_0153,Dr. Rajesh Trivedi,General Physician,Nursing Home,TER_09,48,2
+HCP_0154,Dr. Sanjay Menon,Internal Medicine,Private Clinic,TER_10,171,7
+HCP_0155,Dr. Meera Banerjee,General Physician,Nursing Home,TER_11,87,3
+HCP_0156,Dr. Sanjay Iyer,General Physician,Private Clinic,TER_12,57,2
+HCP_0157,Dr. Pranav Saxena,General Physician,Nursing Home,TER_01,75,3
+HCP_0158,Dr. Sanjay Banerjee,Cardiologist,Tier 1 Corporate Hospital,TER_02,220,8
+HCP_0159,Dr. Kavita Nair,Cardiologist,Nursing Home,TER_03,308,10
+HCP_0160,Dr. Deepa Agarwal,Internal Medicine,Private Clinic,TER_04,148,6
+HCP_0161,Dr. Rekha Nair,Cardiologist,Tier 1 Corporate Hospital,TER_05,234,9
+HCP_0162,Dr. Deepa Nair,Cardiologist,Nursing Home,TER_06,255,9
+HCP_0163,Dr. Suresh Menon,General Physician,Private Clinic,TER_07,87,3
+HCP_0164,Dr. Swati Bhat,General Physician,Nursing Home,TER_08,50,2
+HCP_0165,Dr. Manoj Nair,Internal Medicine,Private Clinic,TER_09,114,5
+HCP_0166,Dr. Rekha Kulkarni,Internal Medicine,Tier 1 Corporate Hospital,TER_10,164,7
+HCP_0167,Dr. Meera Saxena,Cardiologist,Private Clinic,TER_11,207,8
+HCP_0168,Dr. Manoj Malhotra,Internal Medicine,Nursing Home,TER_12,127,5
+HCP_0169,Dr. Amit Nair,General Physician,Tier 1 Corporate Hospital,TER_01,60,2
+HCP_0170,Dr. Vikram Sharma,General Physician,Private Clinic,TER_02,53,2
+HCP_0171,Dr. Nikhil Agarwal,Internal Medicine,Tier 1 Corporate Hospital,TER_03,99,4
+HCP_0172,Dr. Pranav Nair,Cardiologist,Tier 1 Corporate Hospital,TER_04,173,7
+HCP_0173,Dr. Nikhil Sharma,Internal Medicine,Tier 1 Corporate Hospital,TER_05,123,5
+HCP_0174,Dr. Ananya Saxena,General Physician,Nursing Home,TER_06,105,4
+HCP_0175,Dr. Deepa Sharma,Internal Medicine,Nursing Home,TER_07,197,8
+HCP_0176,Dr. Amit Gupta,Cardiologist,Tier 1 Corporate Hospital,TER_08,312,10
+HCP_0177,Dr. Sunita Agarwal,Cardiologist,Nursing Home,TER_09,257,9
+HCP_0178,Dr. Sanjay Trivedi,General Physician,Nursing Home,TER_10,27,1
+HCP_0179,Dr. Rekha Banerjee,General Physician,Nursing Home,TER_11,102,4
+HCP_0180,Dr. Sunita Trivedi,Internal Medicine,Tier 1 Corporate Hospital,TER_12,106,5
+HCP_0181,Dr. Deepa Saxena,General Physician,Tier 1 Corporate Hospital,TER_01,86,3
+HCP_0182,Dr. Amit Deshmukh,Cardiologist,Nursing Home,TER_02,211,8
+HCP_0183,Dr. Deepa Patel,Internal Medicine,Private Clinic,TER_03,109,5
+HCP_0184,Dr. Sunita Trivedi,Internal Medicine,Private Clinic,TER_04,129,5
+HCP_0185,Dr. Amit Verma,Internal Medicine,Private Clinic,TER_05,159,6
+HCP_0186,Dr. Sunita Deshmukh,Cardiologist,Nursing Home,TER_06,226,9
+HCP_0187,Dr. Amit Reddy,General Physician,Private Clinic,TER_07,21,1
+HCP_0188,Dr. Sunita Reddy,General Physician,Private Clinic,TER_08,28,1
+HCP_0189,Dr. Deepa Sharma,Cardiologist,Private Clinic,TER_09,252,9
+HCP_0190,Dr. Rajesh Gupta,General Physician,Private Clinic,TER_10,106,5
+HCP_0191,Dr. Sunita Joshi,Cardiologist,Tier 1 Corporate Hospital,TER_11,184,8
+HCP_0192,Dr. Vikram Patel,Internal Medicine,Tier 1 Corporate Hospital,TER_12,96,4
+HCP_0193,Dr. Suresh Nair,General Physician,Private Clinic,TER_01,106,5
+HCP_0194,Dr. Kavita Bhat,General Physician,Private Clinic,TER_02,61,2
+HCP_0195,Dr. Meera Reddy,Cardiologist,Nursing Home,TER_03,297,10
+HCP_0196,Dr. Manoj Agarwal,Cardiologist,Tier 1 Corporate Hospital,TER_04,171,7
+HCP_0197,Dr. Nikhil Malhotra,General Physician,Nursing Home,TER_05,72,2
+HCP_0198,Dr. Swati Patel,General Physician,Private Clinic,TER_06,81,3
+HCP_0199,Dr. Rajesh Kulkarni,Cardiologist,Tier 1 Corporate Hospital,TER_07,251,9
+HCP_0200,Dr. Deepa Nair,General Physician,Nursing Home,TER_08,30,1
+HCP_0201,Dr. Deepa Choudhury,Internal Medicine,Private Clinic,TER_09,113,5
+HCP_0202,Dr. Meera Menon,General Physician,Private Clinic,TER_10,43,1
+HCP_0203,Dr. Rekha Joshi,Internal Medicine,Nursing Home,TER_11,155,6
+HCP_0204,Dr. Manoj Saxena,Cardiologist,Nursing Home,TER_12,217,8
+HCP_0205,Dr. Deepa Malhotra,General Physician,Private Clinic,TER_01,62,2
+HCP_0206,Dr. Ananya Agarwal,Internal Medicine,Tier 1 Corporate Hospital,TER_02,182,7
+HCP_0207,Dr. Vikram Sharma,Internal Medicine,Nursing Home,TER_03,118,5
+HCP_0208,Dr. Rajesh Iyer,Cardiologist,Private Clinic,TER_04,199,8
+HCP_0209,Dr. Deepa Sharma,Cardiologist,Private Clinic,TER_05,227,9
+HCP_0210,Dr. Deepa Gupta,General Physician,Private Clinic,TER_06,89,3
+HCP_0211,Dr. Swati Iyer,Internal Medicine,Tier 1 Corporate Hospital,TER_07,183,7
+HCP_0212,Dr. Nikhil Trivedi,Cardiologist,Nursing Home,TER_08,289,10
+HCP_0213,Dr. Amit Verma,Cardiologist,Nursing Home,TER_09,281,10
+HCP_0214,Dr. Pranav Trivedi,Cardiologist,Tier 1 Corporate Hospital,TER_10,226,9
+HCP_0215,Dr. Rajesh Patel,Internal Medicine,Nursing Home,TER_11,177,7
+HCP_0216,Dr. Sunita Choudhury,Internal Medicine,Tier 1 Corporate Hospital,TER_12,119,5
+HCP_0217,Dr. Nikhil Reddy,General Physician,Private Clinic,TER_01,74,2
+HCP_0218,Dr. Sanjay Joshi,Internal Medicine,Private Clinic,TER_02,78,3
+HCP_0219,Dr. Rekha Banerjee,Internal Medicine,Private Clinic,TER_03,182,7
+HCP_0220,Dr. Vikram Joshi,Cardiologist,Private Clinic,TER_04,302,10
+HCP_0221,Dr. Nikhil Patel,Internal Medicine,Private Clinic,TER_05,197,8
+HCP_0222,Dr. Suresh Reddy,Internal Medicine,Private Clinic,TER_06,136,6
+HCP_0223,Dr. Swati Trivedi,Internal Medicine,Private Clinic,TER_07,195,8
+HCP_0224,Dr. Sanjay Patel,Internal Medicine,Private Clinic,TER_08,77,3
+HCP_0225,Dr. Rekha Menon,Cardiologist,Private Clinic,TER_09,290,10
+HCP_0226,Dr. Pranav Sharma,Cardiologist,Tier 1 Corporate Hospital,TER_10,217,8
+HCP_0227,Dr. Sanjay Menon,Internal Medicine,Tier 1 Corporate Hospital,TER_11,111,5
+HCP_0228,Dr. Rekha Nair,Cardiologist,Tier 1 Corporate Hospital,TER_12,207,8
+HCP_0229,Dr. Kavita Kulkarni,General Physician,Private Clinic,TER_01,90,3
+HCP_0230,Dr. Meera Joshi,Cardiologist,Private Clinic,TER_02,207,8
+HCP_0231,Dr. Swati Bhat,Cardiologist,Tier 1 Corporate Hospital,TER_03,201,8
+HCP_0232,Dr. Suresh Menon,Cardiologist,Nursing Home,TER_04,150,6
+HCP_0233,Dr. Amit Sharma,Internal Medicine,Tier 1 Corporate Hospital,TER_05,83,3
+HCP_0234,Dr. Sunita Sharma,Cardiologist,Tier 1 Corporate Hospital,TER_06,322,10
+HCP_0235,Dr. Deepa Iyer,Cardiologist,Nursing Home,TER_07,157,6
+HCP_0236,Dr. Sunita Nair,Cardiologist,Private Clinic,TER_08,245,9
+HCP_0237,Dr. Manoj Choudhury,General Physician,Nursing Home,TER_09,48,2
+HCP_0238,Dr. Pranav Saxena,General Physician,Private Clinic,TER_10,28,1
+HCP_0239,Dr. Ananya Iyer,General Physician,Private Clinic,TER_11,107,5
+HCP_0240,Dr. Swati Gupta,Cardiologist,Nursing Home,TER_12,320,10
+HCP_0241,Dr. Suresh Joshi,Cardiologist,Tier 1 Corporate Hospital,TER_01,172,7
+HCP_0242,Dr. Sanjay Choudhury,General Physician,Private Clinic,TER_02,81,3
+HCP_0243,Dr. Sanjay Joshi,Internal Medicine,Nursing Home,TER_03,165,7
+HCP_0244,Dr. Deepa Deshmukh,General Physician,Private Clinic,TER_04,99,4
+HCP_0245,Dr. Vikram Joshi,Cardiologist,Tier 1 Corporate Hospital,TER_05,157,6
+HCP_0246,Dr. Vikram Agarwal,General Physician,Private Clinic,TER_06,82,3
+HCP_0247,Dr. Swati Malhotra,Cardiologist,Private Clinic,TER_07,189,8
+HCP_0248,Dr. Nikhil Gupta,Cardiologist,Tier 1 Corporate Hospital,TER_08,302,10
+HCP_0249,Dr. Nikhil Banerjee,General Physician,Private Clinic,TER_09,31,1
+HCP_0250,Dr. Manoj Sharma,Cardiologist,Nursing Home,TER_10,257,9
+HCP_0251,Dr. Sanjay Choudhury,Cardiologist,Tier 1 Corporate Hospital,TER_11,232,9
+HCP_0252,Dr. Manoj Banerjee,Cardiologist,Tier 1 Corporate Hospital,TER_12,218,8
+HCP_0253,Dr. Sanjay Kulkarni,Internal Medicine,Nursing Home,TER_01,111,5
+HCP_0254,Dr. Vikram Sharma,Cardiologist,Nursing Home,TER_02,212,8
+HCP_0255,Dr. Meera Gupta,General Physician,Private Clinic,TER_03,84,3
+HCP_0256,Dr. Ananya Kulkarni,General Physician,Private Clinic,TER_04,48,2
+HCP_0257,Dr. Sanjay Nair,Internal Medicine,Nursing Home,TER_05,81,3
+HCP_0258,Dr. Amit Nair,General Physician,Private Clinic,TER_06,51,2
+HCP_0259,Dr. Sunita Kulkarni,General Physician,Private Clinic,TER_07,65,2
+HCP_0260,Dr. Pranav Nair,Internal Medicine,Nursing Home,TER_08,113,5
+HCP_0261,Dr. Meera Nair,Cardiologist,Tier 1 Corporate Hospital,TER_09,228,9
+HCP_0262,Dr. Sanjay Iyer,Cardiologist,Private Clinic,TER_10,236,9
+HCP_0263,Dr. Amit Menon,Internal Medicine,Nursing Home,TER_11,80,3
+HCP_0264,Dr. Pranav Banerjee,General Physician,Private Clinic,TER_12,57,2
+HCP_0265,Dr. Deepa Reddy,Cardiologist,Tier 1 Corporate Hospital,TER_01,169,7
+HCP_0266,Dr. Deepa Patel,Internal Medicine,Nursing Home,TER_02,101,4
+HCP_0267,Dr. Pranav Patel,Cardiologist,Tier 1 Corporate Hospital,TER_03,152,6
+HCP_0268,Dr. Ananya Choudhury,Internal Medicine,Tier 1 Corporate Hospital,TER_04,167,7
+HCP_0269,Dr. Rekha Reddy,Cardiologist,Tier 1 Corporate Hospital,TER_05,161,7
+HCP_0270,Dr. Manoj Banerjee,Cardiologist,Nursing Home,TER_06,320,10
+HCP_0271,Dr. Rajesh Saxena,General Physician,Private Clinic,TER_07,96,4
+HCP_0272,Dr. Rekha Iyer,Internal Medicine,Nursing Home,TER_08,156,6
+HCP_0273,Dr. Manoj Deshmukh,Internal Medicine,Nursing Home,TER_09,119,5
+HCP_0274,Dr. Meera Bhat,General Physician,Private Clinic,TER_10,30,1
+HCP_0275,Dr. Pranav Verma,Cardiologist,Private Clinic,TER_11,304,10
+HCP_0276,Dr. Sunita Deshmukh,Internal Medicine,Tier 1 Corporate Hospital,TER_12,171,7
+HCP_0277,Dr. Sanjay Trivedi,Cardiologist,Tier 1 Corporate Hospital,TER_01,305,10
+HCP_0278,Dr. Swati Gupta,Cardiologist,Nursing Home,TER_02,318,10
+HCP_0279,Dr. Rajesh Saxena,General Physician,Tier 1 Corporate Hospital,TER_03,63,2
+HCP_0280,Dr. Meera Bhat,Internal Medicine,Private Clinic,TER_04,83,3
+HCP_0281,Dr. Ananya Saxena,Cardiologist,Tier 1 Corporate Hospital,TER_05,258,9
+HCP_0282,Dr. Rekha Iyer,General Physician,Private Clinic,TER_06,103,4
+HCP_0283,Dr. Kavita Agarwal,General Physician,Nursing Home,TER_07,103,4
+HCP_0284,Dr. Pranav Bhat,General Physician,Private Clinic,TER_08,22,1
+HCP_0285,Dr. Nikhil Reddy,Cardiologist,Tier 1 Corporate Hospital,TER_09,156,6
+HCP_0286,Dr. Amit Patel,Cardiologist,Private Clinic,TER_10,266,9
+HCP_0287,Dr. Suresh Reddy,Internal Medicine,Tier 1 Corporate Hospital,TER_11,193,8
+HCP_0288,Dr. Deepa Bhat,Internal Medicine,Private Clinic,TER_12,111,5
+HCP_0289,Dr. Sanjay Iyer,Internal Medicine,Tier 1 Corporate Hospital,TER_01,109,5
+HCP_0290,Dr. Suresh Menon,Cardiologist,Tier 1 Corporate Hospital,TER_02,238,9
+HCP_0291,Dr. Ananya Gupta,Internal Medicine,Nursing Home,TER_03,94,4
+HCP_0292,Dr. Swati Banerjee,General Physician,Private Clinic,TER_04,55,2
+HCP_0293,Dr. Nikhil Malhotra,Internal Medicine,Private Clinic,TER_05,80,3
+HCP_0294,Dr. Amit Joshi,General Physician,Nursing Home,TER_06,31,1
+HCP_0295,Dr. Swati Saxena,Internal Medicine,Private Clinic,TER_07,173,7
+HCP_0296,Dr. Ananya Patel,Internal Medicine,Nursing Home,TER_08,116,5
+HCP_0297,Dr. Meera Joshi,General Physician,Nursing Home,TER_09,88,3
+HCP_0298,Dr. Pranav Patel,Internal Medicine,Tier 1 Corporate Hospital,TER_10,199,8
+HCP_0299,Dr. Nikhil Agarwal,Internal Medicine,Nursing Home,TER_11,204,8
+HCP_0300,Dr. Sunita Choudhury,General Physician,Private Clinic,TER_12,47,1
+HCP_0301,Dr. Ananya Kulkarni,General Physician,Private Clinic,TER_01,59,2
+HCP_0302,Dr. Swati Choudhury,General Physician,Private Clinic,TER_02,30,1
+HCP_0303,Dr. Swati Reddy,Internal Medicine,Nursing Home,TER_03,167,7
+HCP_0304,Dr. Deepa Nair,General Physician,Private Clinic,TER_04,39,1
+HCP_0305,Dr. Ananya Nair,General Physician,Nursing Home,TER_05,103,4
+HCP_0306,Dr. Rajesh Sharma,General Physician,Private Clinic,TER_06,56,2
+HCP_0307,Dr. Meera Reddy,General Physician,Private Clinic,TER_07,98,4
+HCP_0308,Dr. Sunita Bhat,Internal Medicine,Tier 1 Corporate Hospital,TER_08,152,6
+HCP_0309,Dr. Rajesh Choudhury,Internal Medicine,Private Clinic,TER_09,103,4
+HCP_0310,Dr. Rajesh Sharma,Internal Medicine,Private Clinic,TER_10,143,6
+HCP_0311,Dr. Suresh Gupta,Internal Medicine,Nursing Home,TER_11,94,4
+HCP_0312,Dr. Sunita Trivedi,General Physician,Tier 1 Corporate Hospital,TER_12,108,5
+HCP_0313,Dr. Kavita Joshi,Internal Medicine,Nursing Home,TER_01,112,5
+HCP_0314,Dr. Nikhil Saxena,Cardiologist,Private Clinic,TER_02,268,9
+HCP_0315,Dr. Sanjay Agarwal,General Physician,Nursing Home,TER_03,27,1
+HCP_0316,Dr. Rajesh Nair,General Physician,Nursing Home,TER_04,53,2
+HCP_0317,Dr. Swati Saxena,General Physician,Private Clinic,TER_05,36,1
+HCP_0318,Dr. Manoj Patel,General Physician,Private Clinic,TER_06,91,3
+HCP_0319,Dr. Rekha Verma,General Physician,Private Clinic,TER_07,50,2
+HCP_0320,Dr. Sunita Agarwal,General Physician,Nursing Home,TER_08,85,3
+HCP_0321,Dr. Sanjay Bhat,Internal Medicine,Private Clinic,TER_09,163,7
+HCP_0322,Dr. Sunita Agarwal,Cardiologist,Tier 1 Corporate Hospital,TER_10,212,8
+HCP_0323,Dr. Sanjay Bhat,Internal Medicine,Nursing Home,TER_11,156,6
+HCP_0324,Dr. Deepa Trivedi,Internal Medicine,Private Clinic,TER_12,203,8
+HCP_0325,Dr. Swati Trivedi,Cardiologist,Tier 1 Corporate Hospital,TER_01,220,8
+HCP_0326,Dr. Manoj Deshmukh,Internal Medicine,Nursing Home,TER_02,167,7
+HCP_0327,Dr. Meera Nair,Cardiologist,Tier 1 Corporate Hospital,TER_03,316,10
+HCP_0328,Dr. Sunita Patel,Internal Medicine,Nursing Home,TER_04,148,6
+HCP_0329,Dr. Sunita Agarwal,Internal Medicine,Nursing Home,TER_05,146,6
+HCP_0330,Dr. Ananya Menon,General Physician,Private Clinic,TER_06,44,1
+HCP_0331,Dr. Kavita Iyer,Internal Medicine,Nursing Home,TER_07,118,5
+HCP_0332,Dr. Sunita Reddy,Internal Medicine,Nursing Home,TER_08,120,5
+HCP_0333,Dr. Vikram Verma,General Physician,Tier 1 Corporate Hospital,TER_09,42,1
+HCP_0334,Dr. Kavita Nair,Internal Medicine,Private Clinic,TER_10,99,4
+HCP_0335,Dr. Sunita Patel,Internal Medicine,Tier 1 Corporate Hospital,TER_11,93,4
+HCP_0336,Dr. Rekha Iyer,Internal Medicine,Nursing Home,TER_12,126,5
+HCP_0337,Dr. Kavita Gupta,Internal Medicine,Nursing Home,TER_01,180,7
+HCP_0338,Dr. Manoj Nair,Internal Medicine,Private Clinic,TER_02,164,7
+HCP_0339,Dr. Sanjay Trivedi,Cardiologist,Private Clinic,TER_03,183,7
+HCP_0340,Dr. Deepa Kulkarni,Cardiologist,Nursing Home,TER_04,186,8
+HCP_0341,Dr. Rajesh Reddy,Internal Medicine,Tier 1 Corporate Hospital,TER_05,128,5
+HCP_0342,Dr. Sanjay Bhat,Cardiologist,Nursing Home,TER_06,267,9
+HCP_0343,Dr. Swati Malhotra,General Physician,Private Clinic,TER_07,107,5
+HCP_0344,Dr. Vikram Menon,General Physician,Private Clinic,TER_08,45,1
+HCP_0345,Dr. Ananya Trivedi,Internal Medicine,Private Clinic,TER_09,174,7
+HCP_0346,Dr. Swati Deshmukh,General Physician,Nursing Home,TER_10,55,2
+HCP_0347,Dr. Amit Reddy,Internal Medicine,Tier 1 Corporate Hospital,TER_11,123,5
+HCP_0348,Dr. Meera Verma,General Physician,Nursing Home,TER_12,100,4
+HCP_0349,Dr. Swati Bhat,Internal Medicine,Tier 1 Corporate Hospital,TER_01,85,3
+HCP_0350,Dr. Amit Trivedi,Internal Medicine,Nursing Home,TER_02,76,3
+HCP_0351,Dr. Manoj Sharma,General Physician,Private Clinic,TER_03,58,2
+HCP_0352,Dr. Amit Kulkarni,Cardiologist,Tier 1 Corporate Hospital,TER_04,190,8
+HCP_0353,Dr. Sanjay Patel,General Physician,Private Clinic,TER_05,58,2
+HCP_0354,Dr. Amit Bhat,Cardiologist,Nursing Home,TER_06,308,10
+HCP_0355,Dr. Rajesh Banerjee,Internal Medicine,Tier 1 Corporate Hospital,TER_07,87,3
+HCP_0356,Dr. Suresh Saxena,General Physician,Nursing Home,TER_08,51,2
+HCP_0357,Dr. Sanjay Choudhury,General Physician,Private Clinic,TER_09,63,2
+HCP_0358,Dr. Sunita Agarwal,Cardiologist,Tier 1 Corporate Hospital,TER_10,316,10
+HCP_0359,Dr. Kavita Saxena,Internal Medicine,Private Clinic,TER_11,104,4
+HCP_0360,Dr. Sanjay Iyer,Internal Medicine,Tier 1 Corporate Hospital,TER_12,151,6
+HCP_0361,Dr. Manoj Verma,Cardiologist,Tier 1 Corporate Hospital,TER_01,302,10
+HCP_0362,Dr. Kavita Choudhury,Cardiologist,Tier 1 Corporate Hospital,TER_02,280,10
+HCP_0363,Dr. Kavita Saxena,General Physician,Nursing Home,TER_03,24,1
+HCP_0364,Dr. Suresh Agarwal,General Physician,Nursing Home,TER_04,49,2
+HCP_0365,Dr. Rajesh Verma,Cardiologist,Nursing Home,TER_05,176,7
+HCP_0366,Dr. Rajesh Gupta,Internal Medicine,Tier 1 Corporate Hospital,TER_06,110,5
+HCP_0367,Dr. Vikram Bhat,Internal Medicine,Nursing Home,TER_07,76,3
+HCP_0368,Dr. Meera Choudhury,Internal Medicine,Private Clinic,TER_08,129,5
+HCP_0369,Dr. Suresh Malhotra,General Physician,Private Clinic,TER_09,79,3
+HCP_0370,Dr. Sanjay Choudhury,Internal Medicine,Nursing Home,TER_10,156,6
+HCP_0371,Dr. Meera Choudhury,General Physician,Private Clinic,TER_11,97,4
+HCP_0372,Dr. Pranav Choudhury,General Physician,Private Clinic,TER_12,92,4
+HCP_0373,Dr. Sunita Malhotra,Cardiologist,Nursing Home,TER_01,164,7
+HCP_0374,Dr. Rajesh Kulkarni,General Physician,Nursing Home,TER_02,73,2
+HCP_0375,Dr. Meera Patel,Internal Medicine,Tier 1 Corporate Hospital,TER_03,154,6
+HCP_0376,Dr. Meera Joshi,Cardiologist,Tier 1 Corporate Hospital,TER_04,313,10
+HCP_0377,Dr. Pranav Kulkarni,Internal Medicine,Tier 1 Corporate Hospital,TER_05,99,4
+HCP_0378,Dr. Ananya Joshi,Cardiologist,Nursing Home,TER_06,272,9
+HCP_0379,Dr. Pranav Agarwal,General Physician,Private Clinic,TER_07,79,3
+HCP_0380,Dr. Ananya Menon,Cardiologist,Tier 1 Corporate Hospital,TER_08,274,9
+HCP_0381,Dr. Rekha Nair,General Physician,Private Clinic,TER_09,21,1
+HCP_0382,Dr. Manoj Bhat,General Physician,Private Clinic,TER_10,98,4
+HCP_0383,Dr. Nikhil Verma,Cardiologist,Tier 1 Corporate Hospital,TER_11,259,9
+HCP_0384,Dr. Nikhil Saxena,General Physician,Private Clinic,TER_12,23,1
+HCP_0385,Dr. Sanjay Kulkarni,General Physician,Private Clinic,TER_01,71,2
+HCP_0386,Dr. Suresh Choudhury,Internal Medicine,Nursing Home,TER_02,137,6
+HCP_0387,Dr. Nikhil Menon,Internal Medicine,Nursing Home,TER_03,88,3
+HCP_0388,Dr. Rekha Agarwal,Internal Medicine,Private Clinic,TER_04,204,8
+HCP_0389,Dr. Deepa Trivedi,Cardiologist,Nursing Home,TER_05,202,8
+HCP_0390,Dr. Suresh Joshi,Internal Medicine,Nursing Home,TER_06,156,6
+HCP_0391,Dr. Pranav Kulkarni,Cardiologist,Tier 1 Corporate Hospital,TER_07,283,10
+HCP_0392,Dr. Deepa Choudhury,General Physician,Nursing Home,TER_08,101,4
+HCP_0393,Dr. Suresh Malhotra,Internal Medicine,Nursing Home,TER_09,116,5
+HCP_0394,Dr. Deepa Bhat,General Physician,Private Clinic,TER_10,36,1
+HCP_0395,Dr. Sanjay Deshmukh,General Physician,Private Clinic,TER_11,67,2
+HCP_0396,Dr. Deepa Nair,General Physician,Tier 1 Corporate Hospital,TER_12,79,3
+HCP_0397,Dr. Rajesh Joshi,Internal Medicine,Nursing Home,TER_01,153,6
+HCP_0398,Dr. Suresh Saxena,Cardiologist,Nursing Home,TER_02,231,9
+HCP_0399,Dr. Rajesh Joshi,Cardiologist,Tier 1 Corporate Hospital,TER_03,187,8
+HCP_0400,Dr. Suresh Saxena,General Physician,Nursing Home,TER_04,36,1
+HCP_0401,Dr. Amit Nair,Internal Medicine,Nursing Home,TER_05,102,4
+HCP_0402,Dr. Deepa Malhotra,Internal Medicine,Nursing Home,TER_06,170,7
+HCP_0403,Dr. Pranav Saxena,Cardiologist,Tier 1 Corporate Hospital,TER_07,225,9
+HCP_0404,Dr. Pranav Gupta,General Physician,Private Clinic,TER_08,85,3
+HCP_0405,Dr. Rekha Bhat,Cardiologist,Tier 1 Corporate Hospital,TER_09,212,8
+HCP_0406,Dr. Swati Kulkarni,Internal Medicine,Nursing Home,TER_10,188,8
+HCP_0407,Dr. Sanjay Verma,Cardiologist,Private Clinic,TER_11,262,9
+HCP_0408,Dr. Swati Iyer,General Physician,Private Clinic,TER_12,30,1
+HCP_0409,Dr. Deepa Patel,Cardiologist,Nursing Home,TER_01,297,10
+HCP_0410,Dr. Kavita Reddy,Internal Medicine,Nursing Home,TER_02,96,4
+HCP_0411,Dr. Suresh Choudhury,Cardiologist,Private Clinic,TER_03,264,9
+HCP_0412,Dr. Rajesh Reddy,General Physician,Private Clinic,TER_04,58,2
+HCP_0413,Dr. Rekha Saxena,General Physician,Nursing Home,TER_05,32,1
+HCP_0414,Dr. Ananya Nair,General Physician,Private Clinic,TER_06,42,1
+HCP_0415,Dr. Meera Joshi,Internal Medicine,Private Clinic,TER_07,163,7
+HCP_0416,Dr. Vikram Gupta,Cardiologist,Tier 1 Corporate Hospital,TER_08,324,10
+HCP_0417,Dr. Ananya Joshi,Cardiologist,Tier 1 Corporate Hospital,TER_09,232,9
+HCP_0418,Dr. Deepa Choudhury,Internal Medicine,Private Clinic,TER_10,171,7
+HCP_0419,Dr. Rekha Trivedi,Cardiologist,Nursing Home,TER_11,301,10
+HCP_0420,Dr. Deepa Malhotra,Internal Medicine,Private Clinic,TER_12,185,8
+HCP_0421,Dr. Suresh Choudhury,Internal Medicine,Private Clinic,TER_01,182,7
+HCP_0422,Dr. Swati Banerjee,General Physician,Nursing Home,TER_02,83,3
+HCP_0423,Dr. Rekha Trivedi,Cardiologist,Nursing Home,TER_03,272,9
+HCP_0424,Dr. Sanjay Bhat,Internal Medicine,Nursing Home,TER_04,186,8
+HCP_0425,Dr. Swati Reddy,Internal Medicine,Tier 1 Corporate Hospital,TER_05,164,7
+HCP_0426,Dr. Suresh Nair,General Physician,Nursing Home,TER_06,53,2
+HCP_0427,Dr. Deepa Menon,General Physician,Private Clinic,TER_07,89,3
+HCP_0428,Dr. Kavita Malhotra,Cardiologist,Tier 1 Corporate Hospital,TER_08,276,10
+HCP_0429,Dr. Meera Saxena,General Physician,Private Clinic,TER_09,56,2
+HCP_0430,Dr. Kavita Joshi,Cardiologist,Tier 1 Corporate Hospital,TER_10,318,10
+HCP_0431,Dr. Sanjay Patel,Cardiologist,Nursing Home,TER_11,148,6
+HCP_0432,Dr. Nikhil Kulkarni,General Physician,Nursing Home,TER_12,77,3
+HCP_0433,Dr. Sunita Sharma,Cardiologist,Tier 1 Corporate Hospital,TER_01,302,10
+HCP_0434,Dr. Ananya Agarwal,Internal Medicine,Tier 1 Corporate Hospital,TER_02,183,7
+HCP_0435,Dr. Sanjay Kulkarni,Cardiologist,Nursing Home,TER_03,163,7
+HCP_0436,Dr. Pranav Sharma,Cardiologist,Nursing Home,TER_04,290,10
+HCP_0437,Dr. Ananya Joshi,Internal Medicine,Private Clinic,TER_05,131,5
+HCP_0438,Dr. Pranav Iyer,Cardiologist,Nursing Home,TER_06,292,10
+HCP_0439,Dr. Nikhil Bhat,Internal Medicine,Private Clinic,TER_07,149,6
+HCP_0440,Dr. Swati Gupta,General Physician,Nursing Home,TER_08,80,3
+HCP_0441,Dr. Rekha Joshi,Cardiologist,Nursing Home,TER_09,238,9
+HCP_0442,Dr. Suresh Malhotra,General Physician,Private Clinic,TER_10,70,2
+HCP_0443,Dr. Sanjay Menon,General Physician,Nursing Home,TER_11,88,3
+HCP_0444,Dr. Kavita Agarwal,Internal Medicine,Nursing Home,TER_12,79,3
+HCP_0445,Dr. Sunita Choudhury,Internal Medicine,Tier 1 Corporate Hospital,TER_01,113,5
+HCP_0446,Dr. Manoj Patel,Internal Medicine,Private Clinic,TER_02,144,6
+HCP_0447,Dr. Kavita Kulkarni,Internal Medicine,Tier 1 Corporate Hospital,TER_03,105,4
+HCP_0448,Dr. Rekha Trivedi,Cardiologist,Tier 1 Corporate Hospital,TER_04,250,9
+HCP_0449,Dr. Swati Verma,Cardiologist,Private Clinic,TER_05,264,9
+HCP_0450,Dr. Ananya Bhat,Internal Medicine,Nursing Home,TER_06,144,6
+HCP_0451,Dr. Sunita Nair,Internal Medicine,Tier 1 Corporate Hospital,TER_07,158,6
+HCP_0452,Dr. Vikram Trivedi,Cardiologist,Tier 1 Corporate Hospital,TER_08,305,10
+HCP_0453,Dr. Deepa Nair,Cardiologist,Tier 1 Corporate Hospital,TER_09,304,10
+HCP_0454,Dr. Suresh Malhotra,General Physician,Private Clinic,TER_10,90,3
+HCP_0455,Dr. Manoj Menon,General Physician,Private Clinic,TER_11,33,1
+HCP_0456,Dr. Nikhil Menon,General Physician,Nursing Home,TER_12,22,1
+HCP_0457,Dr. Suresh Reddy,Internal Medicine,Nursing Home,TER_01,163,7
+HCP_0458,Dr. Kavita Malhotra,Internal Medicine,Tier 1 Corporate Hospital,TER_02,191,8
+HCP_0459,Dr. Rajesh Banerjee,Cardiologist,Nursing Home,TER_03,177,7
+HCP_0460,Dr. Rajesh Sharma,Internal Medicine,Nursing Home,TER_04,160,7
+HCP_0461,Dr. Rajesh Malhotra,Internal Medicine,Tier 1 Corporate Hospital,TER_05,172,7
+HCP_0462,Dr. Manoj Banerjee,Cardiologist,Private Clinic,TER_06,256,9
+HCP_0463,Dr. Sanjay Trivedi,Cardiologist,Private Clinic,TER_07,323,10
+HCP_0464,Dr. Ananya Malhotra,Internal Medicine,Tier 1 Corporate Hospital,TER_08,112,5
+HCP_0465,Dr. Nikhil Kulkarni,General Physician,Private Clinic,TER_09,68,2
+HCP_0466,Dr. Pranav Patel,General Physician,Private Clinic,TER_10,104,4
+HCP_0467,Dr. Ananya Sharma,Cardiologist,Tier 1 Corporate Hospital,TER_11,202,8
+HCP_0468,Dr. Deepa Reddy,Cardiologist,Tier 1 Corporate Hospital,TER_12,275,9
+HCP_0469,Dr. Nikhil Gupta,Internal Medicine,Nursing Home,TER_01,80,3
+HCP_0470,Dr. Deepa Reddy,Cardiologist,Tier 1 Corporate Hospital,TER_02,155,6
+HCP_0471,Dr. Kavita Menon,Internal Medicine,Nursing Home,TER_03,115,5
+HCP_0472,Dr. Pranav Verma,Internal Medicine,Private Clinic,TER_04,121,5
+HCP_0473,Dr. Kavita Agarwal,General Physician,Private Clinic,TER_05,79,3
+HCP_0474,Dr. Sanjay Choudhury,General Physician,Private Clinic,TER_06,22,1
+HCP_0475,Dr. Ananya Deshmukh,General Physician,Nursing Home,TER_07,52,2
+HCP_0476,Dr. Ananya Verma,Cardiologist,Tier 1 Corporate Hospital,TER_08,304,10
+HCP_0477,Dr. Meera Bhat,Cardiologist,Tier 1 Corporate Hospital,TER_09,254,9
+HCP_0478,Dr. Rajesh Joshi,General Physician,Private Clinic,TER_10,35,1
+HCP_0479,Dr. Sunita Kulkarni,General Physician,Private Clinic,TER_11,32,1
+HCP_0480,Dr. Nikhil Menon,General Physician,Private Clinic,TER_12,78,3
+HCP_0481,Dr. Kavita Banerjee,Internal Medicine,Nursing Home,TER_01,99,4
+HCP_0482,Dr. Kavita Agarwal,Cardiologist,Tier 1 Corporate Hospital,TER_02,153,6
+HCP_0483,Dr. Vikram Banerjee,Internal Medicine,Private Clinic,TER_03,195,8
+HCP_0484,Dr. Deepa Banerjee,General Physician,Private Clinic,TER_04,104,4
+HCP_0485,Dr. Swati Verma,General Physician,Private Clinic,TER_05,49,2
+HCP_0486,Dr. Rajesh Choudhury,General Physician,Private Clinic,TER_06,81,3
+HCP_0487,Dr. Sunita Nair,Cardiologist,Tier 1 Corporate Hospital,TER_07,319,10
+HCP_0488,Dr. Rajesh Menon,General Physician,Private Clinic,TER_08,41,1
+HCP_0489,Dr. Rajesh Verma,General Physician,Private Clinic,TER_09,54,2
+HCP_0490,Dr. Pranav Trivedi,Cardiologist,Tier 1 Corporate Hospital,TER_10,300,10
+HCP_0491,Dr. Deepa Choudhury,Cardiologist,Nursing Home,TER_11,145,6
+HCP_0492,Dr. Pranav Choudhury,General Physician,Private Clinic,TER_12,57,2
+HCP_0493,Dr. Kavita Reddy,General Physician,Private Clinic,TER_01,33,1
+HCP_0494,Dr. Pranav Gupta,Cardiologist,Nursing Home,TER_02,221,9
+HCP_0495,Dr. Vikram Banerjee,General Physician,Private Clinic,TER_03,42,1
+HCP_0496,Dr. Suresh Saxena,Internal Medicine,Nursing Home,TER_04,174,7
+HCP_0497,Dr. Vikram Sharma,Cardiologist,Tier 1 Corporate Hospital,TER_05,222,9
+HCP_0498,Dr. Meera Verma,Cardiologist,Nursing Home,TER_06,298,10
+HCP_0499,Dr. Swati Bhat,General Physician,Private Clinic,TER_07,22,1
+HCP_0500,Dr. Pranav Bhat,General Physician,Private Clinic,TER_08,97,4
+HCP_0501,Dr. Pranav Patel,Internal Medicine,Private Clinic,TER_09,93,4
+HCP_0502,Dr. Deepa Sharma,Cardiologist,Tier 1 Corporate Hospital,TER_10,308,10
+HCP_0503,Dr. Kavita Patel,Cardiologist,Tier 1 Corporate Hospital,TER_11,264,9
+HCP_0504,Dr. Rekha Bhat,Internal Medicine,Nursing Home,TER_12,152,6
+HCP_0505,Dr. Sunita Bhat,Cardiologist,Private Clinic,TER_01,152,6
+HCP_0506,Dr. Pranav Verma,Internal Medicine,Nursing Home,TER_02,194,8
+HCP_0507,Dr. Ananya Choudhury,Cardiologist,Nursing Home,TER_03,302,10
+HCP_0508,Dr. Suresh Verma,Cardiologist,Nursing Home,TER_04,293,10
+HCP_0509,Dr. Suresh Bhat,General Physician,Private Clinic,TER_05,52,2
+HCP_0510,Dr. Sunita Deshmukh,General Physician,Private Clinic,TER_06,100,4
+HCP_0511,Dr. Ananya Reddy,Cardiologist,Nursing Home,TER_07,312,10
+HCP_0512,Dr. Kavita Saxena,Internal Medicine,Tier 1 Corporate Hospital,TER_08,100,4
+HCP_0513,Dr. Amit Kulkarni,General Physician,Private Clinic,TER_09,48,2
+HCP_0514,Dr. Meera Reddy,General Physician,Nursing Home,TER_10,23,1
+HCP_0515,Dr. Nikhil Bhat,Internal Medicine,Nursing Home,TER_11,165,7
+HCP_0516,Dr. Meera Gupta,Internal Medicine,Nursing Home,TER_12,80,3
+HCP_0517,Dr. Deepa Malhotra,Internal Medicine,Nursing Home,TER_01,101,4
+HCP_0518,Dr. Rekha Choudhury,General Physician,Private Clinic,TER_02,59,2
+HCP_0519,Dr. Rekha Sharma,Internal Medicine,Nursing Home,TER_03,123,5
+HCP_0520,Dr. Rajesh Trivedi,Cardiologist,Tier 1 Corporate Hospital,TER_04,268,9
+HCP_0521,Dr. Swati Nair,General Physician,Private Clinic,TER_05,81,3
+HCP_0522,Dr. Suresh Sharma,Cardiologist,Tier 1 Corporate Hospital,TER_06,232,9
+HCP_0523,Dr. Vikram Trivedi,Internal Medicine,Tier 1 Corporate Hospital,TER_07,125,5
+HCP_0524,Dr. Rekha Nair,Internal Medicine,Tier 1 Corporate Hospital,TER_08,85,3
+HCP_0525,Dr. Deepa Reddy,Cardiologist,Tier 1 Corporate Hospital,TER_09,145,6
+HCP_0526,Dr. Suresh Joshi,General Physician,Private Clinic,TER_10,80,3
+HCP_0527,Dr. Swati Trivedi,Internal Medicine,Nursing Home,TER_11,119,5
+HCP_0528,Dr. Vikram Patel,General Physician,Private Clinic,TER_12,44,1
+HCP_0529,Dr. Pranav Gupta,Cardiologist,Tier 1 Corporate Hospital,TER_01,321,10
+HCP_0530,Dr. Pranav Kulkarni,Cardiologist,Nursing Home,TER_02,305,10
+HCP_0531,Dr. Rajesh Deshmukh,Internal Medicine,Tier 1 Corporate Hospital,TER_03,158,6
+HCP_0532,Dr. Nikhil Banerjee,Internal Medicine,Nursing Home,TER_04,115,5
+HCP_0533,Dr. Amit Nair,General Physician,Private Clinic,TER_05,85,3
+HCP_0534,Dr. Meera Bhat,Internal Medicine,Nursing Home,TER_06,125,5
+HCP_0535,Dr. Meera Banerjee,Internal Medicine,Private Clinic,TER_07,158,6
+HCP_0536,Dr. Deepa Banerjee,Internal Medicine,Private Clinic,TER_08,168,7
+HCP_0537,Dr. Vikram Deshmukh,Cardiologist,Tier 1 Corporate Hospital,TER_09,307,10
+HCP_0538,Dr. Suresh Sharma,Cardiologist,Tier 1 Corporate Hospital,TER_10,245,9
+HCP_0539,Dr. Manoj Agarwal,Cardiologist,Tier 1 Corporate Hospital,TER_11,296,10
+HCP_0540,Dr. Kavita Choudhury,General Physician,Private Clinic,TER_12,37,1
+HCP_0541,Dr. Rekha Reddy,Cardiologist,Tier 1 Corporate Hospital,TER_01,266,9
+HCP_0542,Dr. Ananya Iyer,General Physician,Private Clinic,TER_02,47,1
+HCP_0543,Dr. Swati Kulkarni,General Physician,Nursing Home,TER_03,94,4
+HCP_0544,Dr. Deepa Menon,Internal Medicine,Nursing Home,TER_04,108,5
+HCP_0545,Dr. Rajesh Iyer,Internal Medicine,Tier 1 Corporate Hospital,TER_05,139,6
+HCP_0546,Dr. Ananya Choudhury,Cardiologist,Tier 1 Corporate Hospital,TER_06,290,10
+HCP_0547,Dr. Vikram Sharma,Internal Medicine,Tier 1 Corporate Hospital,TER_07,200,8
+HCP_0548,Dr. Sunita Verma,Cardiologist,Nursing Home,TER_08,280,10
+HCP_0549,Dr. Pranav Kulkarni,Cardiologist,Private Clinic,TER_09,209,8
+HCP_0550,Dr. Deepa Choudhury,Cardiologist,Private Clinic,TER_10,302,10
+HCP_0551,Dr. Rekha Nair,General Physician,Private Clinic,TER_11,46,1
+HCP_0552,Dr. Meera Iyer,Internal Medicine,Tier 1 Corporate Hospital,TER_12,124,5
+HCP_0553,Dr. Sanjay Menon,Internal Medicine,Tier 1 Corporate Hospital,TER_01,196,8
+HCP_0554,Dr. Meera Kulkarni,General Physician,Private Clinic,TER_02,106,5
+HCP_0555,Dr. Sanjay Iyer,General Physician,Private Clinic,TER_03,48,2
+HCP_0556,Dr. Kavita Menon,Cardiologist,Tier 1 Corporate Hospital,TER_04,166,7
+HCP_0557,Dr. Sanjay Choudhury,Cardiologist,Nursing Home,TER_05,306,10
+HCP_0558,Dr. Swati Sharma,Internal Medicine,Nursing Home,TER_06,125,5
+HCP_0559,Dr. Ananya Nair,Internal Medicine,Nursing Home,TER_07,95,4
+HCP_0560,Dr. Pranav Choudhury,Internal Medicine,Nursing Home,TER_08,166,7
+HCP_0561,Dr. Sanjay Sharma,Cardiologist,Nursing Home,TER_09,323,10
+HCP_0562,Dr. Manoj Menon,General Physician,Private Clinic,TER_10,105,4
+HCP_0563,Dr. Rajesh Menon,General Physician,Nursing Home,TER_11,24,1
+HCP_0564,Dr. Vikram Banerjee,Internal Medicine,Tier 1 Corporate Hospital,TER_12,138,6
+HCP_0565,Dr. Meera Nair,General Physician,Private Clinic,TER_01,31,1
+HCP_0566,Dr. Manoj Patel,Internal Medicine,Tier 1 Corporate Hospital,TER_02,94,4
+HCP_0567,Dr. Amit Verma,Cardiologist,Private Clinic,TER_03,259,9
+HCP_0568,Dr. Pranav Kulkarni,Cardiologist,Nursing Home,TER_04,214,8
+HCP_0569,Dr. Pranav Nair,Cardiologist,Tier 1 Corporate Hospital,TER_05,295,10
+HCP_0570,Dr. Amit Patel,General Physician,Private Clinic,TER_06,100,4
+HCP_0571,Dr. Nikhil Joshi,Internal Medicine,Nursing Home,TER_07,78,3
+HCP_0572,Dr. Kavita Joshi,Internal Medicine,Private Clinic,TER_08,146,6
+HCP_0573,Dr. Deepa Agarwal,Internal Medicine,Private Clinic,TER_09,170,7
+HCP_0574,Dr. Rekha Verma,Cardiologist,Tier 1 Corporate Hospital,TER_10,319,10
+HCP_0575,Dr. Vikram Choudhury,General Physician,Private Clinic,TER_11,105,4
+HCP_0576,Dr. Ananya Banerjee,General Physician,Nursing Home,TER_12,40,1
+HCP_0577,Dr. Manoj Iyer,Internal Medicine,Private Clinic,TER_01,104,4
+HCP_0578,Dr. Rajesh Saxena,General Physician,Nursing Home,TER_02,45,1
+HCP_0579,Dr. Kavita Menon,Cardiologist,Tier 1 Corporate Hospital,TER_03,209,8
+HCP_0580,Dr. Suresh Bhat,General Physician,Nursing Home,TER_04,27,1
+HCP_0581,Dr. Pranav Saxena,General Physician,Private Clinic,TER_05,85,3
+HCP_0582,Dr. Kavita Agarwal,Internal Medicine,Private Clinic,TER_06,202,8
+HCP_0583,Dr. Sanjay Agarwal,Internal Medicine,Nursing Home,TER_07,108,5
+HCP_0584,Dr. Sunita Malhotra,Cardiologist,Tier 1 Corporate Hospital,TER_08,263,9
+HCP_0585,Dr. Sunita Joshi,Cardiologist,Tier 1 Corporate Hospital,TER_09,210,8
+HCP_0586,Dr. Nikhil Choudhury,General Physician,Nursing Home,TER_10,53,2
+HCP_0587,Dr. Vikram Trivedi,General Physician,Private Clinic,TER_11,74,2
+HCP_0588,Dr. Suresh Sharma,Internal Medicine,Tier 1 Corporate Hospital,TER_12,87,3
+HCP_0589,Dr. Swati Kulkarni,General Physician,Private Clinic,TER_01,93,4
+HCP_0590,Dr. Rekha Gupta,Internal Medicine,Tier 1 Corporate Hospital,TER_02,188,8
+HCP_0591,Dr. Pranav Kulkarni,General Physician,Private Clinic,TER_03,43,1
+HCP_0592,Dr. Nikhil Patel,Cardiologist,Nursing Home,TER_04,156,6
+HCP_0593,Dr. Manoj Reddy,General Physician,Private Clinic,TER_05,94,4
+HCP_0594,Dr. Swati Gupta,Internal Medicine,Tier 1 Corporate Hospital,TER_06,167,7
+HCP_0595,Dr. Deepa Gupta,Cardiologist,Nursing Home,TER_07,231,9
+HCP_0596,Dr. Sanjay Nair,Internal Medicine,Nursing Home,TER_08,195,8
+HCP_0597,Dr. Vikram Banerjee,General Physician,Nursing Home,TER_09,28,1
+HCP_0598,Dr. Sanjay Sharma,Internal Medicine,Private Clinic,TER_10,125,5
+HCP_0599,Dr. Vikram Malhotra,Internal Medicine,Private Clinic,TER_11,134,6
+HCP_0600,Dr. Suresh Deshmukh,Cardiologist,Tier 1 Corporate Hospital,TER_12,157,6
